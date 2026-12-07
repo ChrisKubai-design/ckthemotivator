@@ -1,2 +1,2 @@
 # ckthemotivator
-I am Chris Kubay the Author
+I am Chris Kubai the Author
