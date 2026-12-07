@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Speaking & Events | Chris Kubai</title><meta name="description" content="Invite Chris Kubai to speak at your school, college, church, youth group or organisation.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><a class="logo" href="index.html">CHRIS KUBAI<small>Author · Project Manager · Global Citizen</small></a>
+<nav><a href="index.html">Home</a><a href="index.html#about">About Chris</a><a href="index.html#book">The Book</a><a href="index.html#shop">Shop</a><a href="news.html">News</a><a href="events.html">Events</a><a href="index.html#contact">Contact</a></nav>
+<a class="cartbtn" style="text-decoration:none" href="index.html#shop">Buy the book</a></header>
+<div class="pagehead"><div><div class="kicker">Speaking &amp; Events</div><h1>Invite Chris to speak</h1><p style="max-width:720px">Chris shares how a village boy from Kakamega, with early jobs as a waiter, park attendant and security guard, went on to work in embassies, the United Nations and international organisations, and what young people can do today, with or without a degree.</p></div></div>
+<section><div class="two"><div><h2>Talk topics</h2><ul class="t">
+<li><b>Success beyond a degree:</b> building a career with skills, certificates and courage.</li>
+<li><b>From village to the world:</b> dreams, faith and perseverance.</li>
+<li><b>Lessons from embassies and international organisations:</b> protocol, discretion and reliability.</li>
+<li><b>Small beginnings matter:</b> what first jobs teach you.</li></ul>
+<h3 style="margin-top:28px">Who it's for</h3><p>Schools, colleges and TVETs, churches and youth groups, graduates' forums, community organisations and companies.</p>
+<h3>Formats</h3><p>Keynote talk, workshop, panel or fireside Q&amp;A, with an optional book table and signing. Bulk orders for schools and groups: just mention it in your message.</p></div>
+<div><h2>Upcoming events</h2><div class="card"><h3>No events scheduled yet</h3><p>New dates will appear here. Want Chris at your event? Send an invitation below.</p></div>
+<!-- To add an event, copy the card above and change its text. -->
+</div></div></section>
+<div class="band"><section><div class="kicker">Invitation</div><h2>Send an invitation</h2><p>Fill in the form, then choose WhatsApp or email. Your message opens ready to send.</p>
+<div class="form2"><div><label>Your name</label><input id="n"></div><div><label>Organisation</label><input id="o"></div>
+<div><label>Email</label><input id="e" type="email"></div><div><label>Phone / WhatsApp</label><input id="p" type="tel"></div>
+<div><label>Event date</label><input id="d" type="date"></div><div><label>Location</label><input id="l"></div>
+<div><label>Expected audience</label><input id="a" placeholder="e.g. 200 students"></div>
+<div><label>Type of event</label><select id="t"><option>School or college talk</option><option>Church or youth group</option><option>Conference or keynote</option><option>Workshop</option><option>Other</option></select></div>
+<div class="full"><label>Message</label><textarea id="m" rows="4"></textarea></div></div>
+<button class="btn" onclick="send('wa')">Send via WhatsApp</button><button class="btn alt" onclick="send('mail')">Send by email</button><div id="msg" style="font-size:15px"></div></section></div>
+<footer><a href="index.html">Home</a><a href="news.html">News</a><a href="events.html">Events</a><a href="https://www.facebook.com/people/Beyond-A-University-Degree-My-Journey/61597058640827/" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/beyondauniversitydegree3742441" target="_blank" rel="noopener">Instagram</a><a href="#">TikTok</a><a href="#">LinkedIn</a><p>© 2026 Chris Kubai · ckthemotivator.com</p></footer>
+<script>
+// Put your real contact details here (digits only for WhatsApp, with country code).
+const WHATSAPP='254704565250', EMAIL='hello@ckthemotivator.com';
+function send(how){const v=id=>document.getElementById(id).value.trim();
+ if(!v('n')||!v('m')||(!v('e')&&!v('p'))){document.getElementById('msg').textContent='Please add your name, a way to reach you and a short message.';return}
+ const t='Speaking invitation\nName: '+v('n')+'\nOrganisation: '+v('o')+'\nEmail: '+v('e')+'\nPhone: '+v('p')+'\nEvent: '+v('t')+'\nDate: '+v('d')+'\nLocation: '+v('l')+'\nAudience: '+v('a')+'\nMessage: '+v('m');
+ location.href=how==='wa'?'https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(t):'mailto:'+EMAIL+'?subject='+encodeURIComponent('Speaking invitation: '+v('n'))+'&body='+encodeURIComponent(t)}
+</script></body></html>
